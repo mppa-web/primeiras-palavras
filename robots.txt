@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://primeiraspalavrasapp.com.br/sitemap.xml

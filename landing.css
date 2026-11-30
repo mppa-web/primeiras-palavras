@@ -145,3 +145,26 @@ details p { margin: 10px 0 0; max-width: 660px; }
 .moments { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 56px; text-align: left; }
 .moment { background: var(--surface); border-radius: 22px; padding: 24px; font-size: 13px; color: var(--faint); }
 .moment q { display: block; font: italic 400 30px/1.15 'Newsreader', serif; color: var(--ink); margin-bottom: 10px; }
+
+/* Seção "Ouça uma primeira palavra" */
+.demo { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+@media (max-width: 860px) { .demo { grid-template-columns: minmax(0, 1fr); } }
+.demo-card { background: var(--surface); border: 1px solid var(--line); border-radius: 26px; padding: 30px; }
+.demo-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.demo-top q { font: 400 clamp(40px, 6vw, 56px)/1 'Newsreader', serif; color: var(--ink); quotes: "“" "”"; }
+.demo-top > span { font-size: 14px; color: var(--muted); }
+.demo-play { --p: 0%; display: flex; align-items: center; gap: 16px; width: 100%; margin: 24px 0 0; padding: 14px 18px 14px 14px;
+  border: 1px solid var(--line); border-radius: 99px; background: var(--bg); cursor: pointer; }
+.demo-play:hover { border-color: var(--accent); }
+.demo-play .ico { flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--accent); position: relative; }
+.demo-play .ico::after { content: ""; position: absolute; left: 19px; top: 15px; border-left: 14px solid #fff; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.demo-play.on .ico::after { left: 17px; top: 16px; width: 5px; height: 16px; border: 0; background: #fff; box-shadow: 9px 0 0 #fff; }
+.demo-wv { flex: 1; display: flex; align-items: center; gap: 3px; height: 46px; min-width: 0;
+  -webkit-mask: linear-gradient(90deg, #000 var(--p), rgba(0,0,0,.35) var(--p)); mask: linear-gradient(90deg, #000 var(--p), rgba(0,0,0,.35) var(--p)); }
+.demo-play:not(.on) .demo-wv { -webkit-mask: none; mask: none; }
+.demo-wv b { flex: 1; min-width: 2px; border-radius: 3px; background: var(--accent); }
+.demo-note { margin: 22px 0 0; font: italic 400 19px/1.4 'Newsreader', serif; color: var(--ink2, var(--muted)); }
+.demo-credit { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); }
+.demo-video { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.demo-video video { width: 100%; max-width: 300px; aspect-ratio: 720 / 1290; border-radius: 28px; background: #1d1714; display: block;
+  box-shadow: 0 24px 50px rgba(42, 34, 32, .18); }
