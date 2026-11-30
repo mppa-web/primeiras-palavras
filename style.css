@@ -2,14 +2,14 @@
 
 :root {
   --bg: #FBF8F4; --surface: #fff; --sunken: #F1EAE1; --line: #EDE5DA;
-  --ink: #2A2220; --ink2: #4A403B; --muted: #6E625B; --faint: #8A7C73;
-  --accent: #C0603A; --red: #B4462C;
+  --ink: #2A2220; --ink2: #4A403B; --muted: #6E625B; --faint: #73665F; /* faint escurecido p/ contraste AA */
+  --accent: #C0603A; --accent-text: #A34E2D; /* terracota para texto pequeno (contraste AA) */ --red: #B4462C;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink2);
   font: 16px/1.65 'Plus Jakarta Sans', system-ui, sans-serif; }
-a { color: var(--accent); text-underline-offset: 3px; }
+a { color: var(--accent-text); text-underline-offset: 3px; }
 a:hover { color: var(--ink); }
 
 body[data-lang="pt"] [lang="en"], body[data-lang="en"] [lang="pt-BR"] { display: none; }
