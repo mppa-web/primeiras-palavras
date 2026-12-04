@@ -3,7 +3,7 @@ const SITE = {
   owner: 'Italo José Zarantonelo Trindade',          // pessoa ou empresa responsável pelo app
   email: 'minhasprimeiraspalavrasapp@gmail.com',      // e-mail de contato / privacidade
   updated: { pt: '22 de setembro de 2026', en: 'September 22, 2026' },
-  playUrl: '',      // quando o app sair: 'https://play.google.com/store/apps/details?id=...'
+  playUrl: 'https://play.google.com/store/apps/details?id=com.primeiraspalavras.app',      
   waitlistUrl: 'https://script.google.com/macros/s/AKfycbziB3h4DwXXN2o3M1bFWCOUpznjMhT24Vj2tyacMRkrwBSvrIz6Qx44Q9-ZlAvxDgTwvg/exec',  // URL do Apps Script da lista do iPhone (ver ferramentas/lista-iphone.gs)
 };
 // ─────────────────────────────────────────────────────────────────────
