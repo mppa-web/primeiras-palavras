@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://primeiraspalavrasapp.com.br/img/og.png">
 <link rel="icon" href="img/logo.png">
 <link rel="stylesheet" href="style.css?v=2">
-<link rel="stylesheet" href="landing.css?v=4">
+<link rel="stylesheet" href="landing.css?v=5">
 </head>
 <body class="landing emo">
 <header class="top">
@@ -25,7 +25,7 @@
 <main class="lp">
 <section class="wrap hero">
   <div>
-    <p lang="pt-BR" class="eyebrow">Android · em breve</p><p lang="en" class="eyebrow">Android · coming soon</p>
+    <p lang="pt-BR" class="eyebrow"><span class="soon">Android · em breve</span><span class="live">Disponível para Android</span></p><p lang="en" class="eyebrow"><span class="soon">Android · coming soon</span><span class="live">Now on Android</span></p>
     <h1 lang="pt-BR">Um dia, “aba” vira <em>“água”</em>.</h1><h1 lang="en">One day, “wa-wa” becomes <em>“water”</em>.</h1>
     <p lang="pt-BR" class="lead">Esse jeitinho de falar dura poucos meses. Grave em segundos, veja cada palavra crescer com a idade e guarde para sempre — no seu próprio Google Drive.</p><p lang="en" class="lead">This way of talking lasts only a few months. Record in seconds, watch each word grow with age and keep it forever — in your own Google Drive.</p>
     <div class="ctas">
@@ -35,6 +35,7 @@
 <p class="note soon"><span lang="pt-BR">Em teste fechado no Google Play. Falta pouco.</span><span lang="en">In closed testing on Google Play. Almost there.</span></p>
   </div>
   <div class="hero-photo">
+    <div class="hero-phone" aria-hidden="true"><img src="img/hero-app.jpg" alt="" width="400" height="800" loading="eager"></div>
     <div class="photo"><img src="src/hero-familia.jpg" alt="Criança e família no dia a dia" fetchpriority="high" onerror="this.onerror=null;this.src='img/hero.jpg'"></div>
     <div class="evo">
       <p lang="pt-BR" class="evo-h">A palavra “água” do Theo</p><p lang="en" class="evo-h">Theo’s word “água”</p>
@@ -70,7 +71,7 @@
 </div></section>
 <section class="s" id="como"><div class="wrap">
   <h2 lang="pt-BR">Tão rápido quanto o momento</h2><h2 lang="en">As quick as the moment</h2><p lang="pt-BR" class="sub">Ela falou, você gravou. O resto o app organiza.</p><p lang="en" class="sub">They said it, you recorded it. The app does the rest.</p>
-  <div class="steps">
+  <div class="steps journey" data-journey>
     <div class="step"><span class="n">1</span><h3 lang="pt-BR">Grave ou escreva</h3><h3 lang="en">Record or write</h3><p lang="pt-BR">Toque no botão e grave em áudio ou vídeo. Não deu para gravar? Escreva a frase e descreva o momento. Também dá para importar da galeria e do WhatsApp.</p><p lang="en">Tap the button and record audio or video. Couldn’t record in time? Write the phrase down and describe the moment. You can also import from your gallery and WhatsApp.</p></div>
     <div class="step"><span class="n">2</span><h3 lang="pt-BR">Diga a palavra</h3><h3 lang="en">Name the word</h3><p lang="pt-BR">Escreva o que ela falou. O app sugere as palavras já cadastradas e anota sozinho a data e a idade.</p><p lang="en">Type what they said. The app suggests words you already have and notes the date and age for you.</p></div>
     <div class="step"><span class="n">3</span><h3 lang="pt-BR">Guarde</h3><h3 lang="en">Keep it</h3><p lang="pt-BR">Cada gravação vai para uma pasta no seu Google Drive, com o nome da palavra e a idade no arquivo. As frases escritas viram arquivos de texto, fáceis de abrir em qualquer lugar.</p><p lang="en">Each recording goes to a folder in your Google Drive, named with the word and the age. Written phrases become plain text files you can open anywhere.</p></div>
@@ -113,10 +114,14 @@
 <section class="s band" id="planos"><div class="wrap">
   <h2 lang="pt-BR">Planos</h2><h2 lang="en">Plans</h2>
   <p lang="pt-BR" class="sub">Comece de graça. Assine quando quiser guardar tudo.</p><p lang="en" class="sub">Start free. Subscribe when you want to keep everything.</p>
-  <div class="plans">
+  <div class="billing" role="group" aria-label="Período da assinatura">
+    <button type="button" data-bill="m" aria-pressed="true"><span lang="pt-BR">Mensal</span><span lang="en">Monthly</span></button>
+    <button type="button" data-bill="y" aria-pressed="false"><span lang="pt-BR">Anual</span><span lang="en">Yearly</span> <em>−33%</em></button>
+  </div>
+  <div class="plans" data-bill-view="m">
     <div class="plan"><h3 lang="pt-BR">Grátis</h3><h3 lang="en">Free</h3><p class="price">R$ 0</p>
       <ul class="checks sm"><li><div lang="pt-BR">Guarda 3 áudios e 2 vídeos no aparelho</div><div lang="en">Keeps 3 audios and 2 videos on the device</div></li><li><div lang="pt-BR">Envia até 6 áudios e 4 vídeos ao Google Drive</div><div lang="en">Uploads up to 6 audios and 4 videos to Google Drive</div></li><li><div lang="pt-BR">Frases em texto sem limite</div><div lang="en">Unlimited written phrases</div></li><li><div lang="pt-BR">Guarda 10 fotos e envia até 20 ao Google Drive</div><div lang="en">Keeps 10 photos and uploads up to 20 to Google Drive</div></li><li><div lang="pt-BR">Dá para usar sem conta, no modo convidado</div><div lang="en">Works without an account, in guest mode</div></li></ul></div>
-    <div class="plan pro"><h3>Pro <span class="tag"><span lang="pt-BR">anual: 33% a menos</span><span lang="en">yearly: 33% off</span></span></h3><p class="price">R$ 9,90<small><span lang="pt-BR"> /mês</span><span lang="en"> /month</span></small></p><p class="alt"><span lang="pt-BR">ou R$ 79,90 por ano</span><span lang="en">or R$ 79.90 per year</span></p>
+    <div class="plan pro"><h3>Pro <span class="tag"><span lang="pt-BR">anual: 33% a menos</span><span lang="en">yearly: 33% off</span></span></h3><p class="price bill-m">R$ 9,90<small><span lang="pt-BR"> /mês</span><span lang="en"> /month</span></small></p><p class="alt bill-m"><span lang="pt-BR">ou R$ 79,90 por ano, com 33% a menos</span><span lang="en">or R$ 79.90 per year, 33% less</span></p><p class="price bill-y">R$ 79,90<small><span lang="pt-BR"> /ano</span><span lang="en"> /year</span></small></p><p class="alt bill-y"><span lang="pt-BR">equivale a R$ 6,66 por mês · economize R$ 38,90 no ano</span><span lang="en">about R$ 6.66 a month · save R$ 38.90 a year</span></p>
       <ul class="checks sm"><li><div lang="pt-BR">Áudios, vídeos e fotos sem limite</div><div lang="en">Unlimited audios, videos and photos</div></li><li><div lang="pt-BR">Livrinho em PDF — e continua liberado mesmo se você cancelar</div><div lang="en">PDF book — and it stays unlocked even if you cancel</div></li><li><div lang="pt-BR">Envio automático para o Google Drive</div><div lang="en">Automatic upload to Google Drive</div></li><li><div lang="pt-BR">Cancele quando quiser pela Google Play</div><div lang="en">Cancel any time in Google Play</div></li></ul></div>
   </div>
   <p lang="pt-BR" class="note after">Preços em reais. Fora do Brasil, o Google Play mostra o valor na sua moeda.</p><p lang="en" class="note after">Prices in Brazilian reais. Outside Brazil, Google Play shows your local price.</p>
@@ -168,6 +173,13 @@
   <p lang="pt-BR" class="sub">Novidades, dicas de fala e bastidores do app.</p><p lang="en" class="sub">News, speech tips and behind-the-scenes.</p>
   <div class="social"><a class="btn sec" href="https://www.instagram.com/appminhasprimeiraspalavras/" target="_blank" rel="noopener">Instagram</a><a class="btn sec" href="https://www.threads.com/@appminhasprimeiraspalavras" target="_blank" rel="noopener">Threads</a><span class="note">@appminhasprimeiraspalavras</span></div>
 </div></section>
+<section class="s closing"><div class="wrap narrow">
+  <h2 lang="pt-BR">Comece hoje a guardar a voz <em>dessa fase</em>.</h2><h2 lang="en">Start keeping the voice of <em>this stage</em> today.</h2>
+  <p lang="pt-BR" class="sub">Grátis para começar. Sem anúncios. Tudo no seu celular e no seu Google Drive.</p><p lang="en" class="sub">Free to start. No ads. Everything on your phone and in your Google Drive.</p>
+  <div class="ctas">
+    <a class="btn pri play" data-play href="#ios"><span class="soon"><span lang="pt-BR">Em breve no Google Play</span><span lang="en">Coming soon to Google Play</span></span><span class="live"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></span></a>
+  </div>
+</div></section>
 </main>
 <footer>
   <span>© 2026 Minhas Primeiras Palavras</span>
@@ -178,6 +190,27 @@
   <a href="mailto:minhasprimeiraspalavrasapp@gmail.com">minhasprimeiraspalavrasapp@gmail.com</a>
 </footer>
 <script src="site.js?v=4"></script>
+<script>
+/* Chave Mensal/Anual dos planos. */
+document.querySelectorAll('.billing button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.billing button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    document.querySelector('[data-bill-view]').dataset.billView = b.dataset.bill;
+  });
+});
+/* "Como funciona": a linha entre os passos se preenche conforme a rolagem. */
+(function () {
+  var j = document.querySelector('[data-journey]'); if (!j) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { j.style.setProperty('--p', 1); return; }
+  var tick = function () {
+    var r = j.getBoundingClientRect(), h = innerHeight;
+    var p = Math.min(1, Math.max(0, (h * 0.85 - r.top) / (r.height + h * 0.35)));
+    j.style.setProperty('--p', p.toFixed(3));
+    j.querySelectorAll('.step').forEach(function (s, i, all) { s.classList.toggle('on', p >= i / all.length + 0.02); });
+  };
+  addEventListener('scroll', tick, { passive: true }); addEventListener('resize', tick); tick();
+})();
+</script>
 <script>
 /* Cartão de áudio de exemplo: um toque toca, outro pausa. */
 document.querySelectorAll('.demo-play').forEach(function (b) {
